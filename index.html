@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Miralume Joalheria e Ótica | Joias, relógios e óculos em Serra Clara, RS</title>
+  <meta name="description" content="Joias, alianças, relógios, armações e óculos de sol em Serra Clara, no Rio Grande do Sul. Projeto conceitual de portfólio com loja fictícia.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#17382a">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Miralume Joalheria e Ótica">
+  <meta property="og:title" content="Joias, relógios e óculos em Serra Clara, RS">
+  <meta property="og:description" content="Projeto conceitual de portfólio: landing page de uma joalheria e ótica fictícia.">
+  <!-- og:url e og:image exigem endereço completo. Incluir quando o domínio estiver definido. -->
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/img/hero-oculos-e-anel.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Gilda+Display&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <!-- Os dados estruturados JewelryStore são gerados no script.js. -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- Símbolos reutilizados na página -->
+  <svg class="simbolos" aria-hidden="true" focusable="false">
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+    <!-- Marca da página: duas lentes unidas por uma ponte; uma delas é um anel com pedra -->
+    <symbol id="i-lente-anel" viewBox="0 0 64 34">
+      <g fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="16" cy="20" r="12.5"/>
+        <circle cx="48" cy="20" r="12.5"/>
+        <path d="M28 16.5c2.4-2.6 5.6-2.6 8 0"/>
+      </g>
+      <path fill="currentColor" d="M44.2 1.5h7.6l2.7 3.2L48 11.6l-6.5-6.9z"/>
+    </symbol>
+  </svg>
+
+  <header class="topo">
+    <div class="topo__linha">
+      <a class="marca" href="#inicio" aria-label="Miralume Joalheria e Ótica, voltar ao início">
+        <svg class="marca__simbolo" aria-hidden="true"><use href="#i-lente-anel"/></svg>
+        <span class="marca__nome">Miralume <small>Joalheria e Ótica</small></span>
+      </a>
+
+      <nav class="menu" id="menu" aria-label="Principal">
+        <ul>
+          <li><a href="#vitrine">Vitrine</a></li>
+          <li><a href="#presentes">Presentes</a></li>
+          <li><a href="#otica">Ótica</a></li>
+          <li><a href="#duvidas">Dúvidas</a></li>
+          <li><a href="#local">Onde fica</a></li>
+        </ul>
+      </nav>
+
+      <a class="botao botao--linha topo__whats" href="https://wa.me/" data-wa="geral">
+        <svg aria-hidden="true"><use href="#i-whatsapp"/></svg><span>WhatsApp</span>
+      </a>
+      <button class="topo__abrir" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="so-leitor">Abrir menu</span>
+        <span class="topo__tracos" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__foto">
+        <img src="assets/img/hero-oculos-e-anel.webp" width="832" height="1040" fetchpriority="high"
+             alt="Óculos redondos de armação dourada sobre veludo verde, com um anel de pedra clara encostado em uma das lentes.">
+      </div>
+      <div class="hero__texto">
+        <h1 id="hero-titulo">Joias e óculos na mesma vitrine</h1>
+        <p>Presentes, relógios, armações e óculos de sol em Serra&nbsp;Clara, no Rio Grande do Sul.</p>
+        <div class="acoes">
+          <a class="botao botao--claro" href="https://wa.me/" data-wa="geral">
+            <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Chamar no WhatsApp
+          </a>
+          <a class="link" href="#local" data-mapa>Como chegar</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao categorias" id="categorias" aria-labelledby="categorias-titulo">
+      <div class="secao__topo">
+        <h2 id="categorias-titulo">O que você está procurando?</h2>
+        <p>Toque em uma categoria para perguntar no WhatsApp.</p>
+      </div>
+      <!-- Preenchido pelo script.js: cada par de categorias vira um par de lentes -->
+      <div class="lentes" data-lista="categorias"></div>
+    </section>
+
+    <section class="secao vitrine" id="vitrine" aria-labelledby="vitrine-titulo">
+      <div class="secao__topo">
+        <h2 id="vitrine-titulo">Seis peças para começar</h2>
+        <p>Fotos ilustrativas. Peça a foto real e o preço no WhatsApp.</p>
+      </div>
+      <div class="filtro" role="group" aria-label="Filtrar peças por categoria" data-lista="filtros"></div>
+      <p class="so-leitor" role="status" data-status-filtro></p>
+      <ul class="produtos" data-lista="produtos"></ul>
+    </section>
+
+    <section class="presentes" id="presentes" aria-labelledby="presentes-titulo">
+      <img src="assets/img/aliancas.webp" width="1600" height="1067" loading="lazy" decoding="async"
+           alt="Duas alianças douradas, uma apoiada na outra, sobre tecido claro.">
+      <div class="presentes__texto">
+        <h2 id="presentes-titulo">Alguém vai lembrar do dia em que abriu essa caixinha</h2>
+        <div>
+          <p>Um pedido, um aniversário, um obrigado que ficou para depois. Conte para quem é e quanto você quer gastar. A loja ajuda a escolher.</p>
+          <div class="acoes">
+            <a class="botao" href="https://wa.me/" data-wa="presente">
+              <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Pedir ajuda com um presente
+            </a>
+            <a class="link" href="https://wa.me/" data-wa="aliancas">Perguntar sobre alianças</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao otica" id="otica" aria-labelledby="otica-titulo">
+      <div class="otica__foto">
+        <img src="assets/img/otica-armacao.webp" width="1000" height="800" loading="lazy" decoding="async"
+             alt="Óculos de grau com armação tartaruga e metal apoiados sobre um livro.">
+      </div>
+      <div class="otica__texto">
+        <h2 id="otica-titulo">Da receita aos óculos prontos</h2>
+        <ol class="passos">
+          <li><h3>Traga a receita</h3><p>Em papel, no celular ou por foto no WhatsApp.</p></li>
+          <li><h3>Prove as armações</h3><p>Veja o que combina com você e fica confortável.</p></li>
+          <li><h3>Escolha as lentes</h3><p>Conte sua rotina e veja as opções para a sua receita.</p></li>
+          <li><h3>Confirme o pedido</h3><p>Confira valor e prazo. Em média, <span data-campo="prazoOculos">7 dias úteis</span>.</p></li>
+          <li><h3>Busque os óculos</h3><p>Experimente na loja antes de sair.</p></li>
+        </ol>
+        <p class="nota">O exame de vista e a receita são feitos pelo seu oftalmologista.</p>
+        <a class="botao" href="https://wa.me/" data-wa="receita">
+          <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Enviar receita pelo WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <section class="secao servicos" id="servicos" aria-labelledby="servicos-titulo">
+      <h2 id="servicos-titulo">O que a loja faz por você</h2>
+      <dl class="servicos__lista" data-lista="servicos"></dl>
+    </section>
+
+    <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="sobre__texto">
+        <h2 id="sobre-titulo">De um lado o ourives, do outro as lentes</h2>
+        <p data-campo="historia">A Miralume começou em 1998, na oficina de ourives do seu Anselmo. Em 2009, a filha Clarice abriu a ótica na sala ao lado. Hoje, as duas dividem a mesma vitrine.</p>
+        <h3>Também na loja</h3>
+        <ul class="sobre__lista" data-lista="tambem"></ul>
+      </div>
+      <div class="sobre__foto">
+        <img src="assets/img/loja-vitrine.webp" width="1000" height="800" loading="lazy" decoding="async"
+             alt="Prateleiras claras com colares e brincos expostos, iluminadas pelo sol da tarde.">
+      </div>
+    </section>
+
+    <section class="secao avaliacoes" id="avaliacoes" aria-labelledby="avaliacoes-titulo">
+      <h2 id="avaliacoes-titulo">Quem já comprou conta</h2>
+      <p class="nota">Avaliações fictícias, criadas para este projeto.</p>
+      <ul data-lista="avaliacoes"></ul>
+    </section>
+
+    <section class="secao duvidas" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div>
+        <h2 id="duvidas-titulo">Antes de você perguntar</h2>
+        <p>Não achou a sua dúvida? <a class="link" href="https://wa.me/" data-wa="duvida">Mandar pergunta no WhatsApp</a></p>
+      </div>
+      <div class="acordeao" data-lista="perguntas"></div>
+    </section>
+
+    <section class="secao local" id="local" aria-labelledby="local-titulo">
+      <h2 id="local-titulo">Passe na loja</h2>
+      <dl class="local__dados">
+        <div><dt>Endereço</dt><dd><span data-campo="endereco">Rua do Lampião, 48, Centro</span><br><span data-campo="cidadeUf">Serra Clara, RS</span></dd></div>
+        <div><dt>Horário</dt><dd data-campo="horario">Segunda a sexta, 9h às 18h30. Sábado, 9h às 13h.</dd></div>
+        <div><dt>WhatsApp</dt><dd><a class="link" href="https://wa.me/" data-wa="geral" data-campo="whatsappExibicao">(51) 90000-0000</a></dd></div>
+      </dl>
+      <a class="botao" href="https://www.google.com/maps/search/?api=1&amp;query=Rio%20Grande%20do%20Sul%2C%20Brasil" data-mapa>Abrir no Google Maps</a>
+    </section>
+
+    <section class="final" aria-labelledby="final-titulo">
+      <h2 id="final-titulo">Conte o que você procura</h2>
+      <p>Uma foto, uma receita ou só uma ideia já ajuda.</p>
+      <a class="botao botao--claro" href="https://wa.me/" data-wa="final">
+        <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>Conversar no WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape__linha">
+      <p><strong data-campo="nome">Miralume Joalheria e Ótica</strong><br><span data-campo="cidadeUf">Serra Clara, RS</span></p>
+      <p>Instagram: <span data-campo="instagram">@casamiralume.exemplo</span></p>
+    </div>
+    <p class="rodape__aviso">Projeto conceitual de portfólio. A loja, os contatos e as avaliações são fictícios. Desenvolvido por Théo Michielin</p>
+  </footer>
+
+  <a class="flutuante" href="https://wa.me/" data-wa="geral" aria-label="Chamar a loja no WhatsApp">
+    <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+  </a>
+
+  <noscript><p class="sem-js">Ative o JavaScript para ver a lista de peças, serviços e perguntas.</p></noscript>
+</body>
+</html>

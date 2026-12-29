@@ -4,6 +4,8 @@ Projeto conceitual de portfólio. A loja, os contatos, os produtos e as avaliaç
 
 Página única em HTML, CSS e JavaScript puros, pensada primeiro para o celular. O objetivo é levar o visitante a chamar no WhatsApp ou ir à loja.
 
+Demonstração: https://theo-michielin.github.io/miralume-joalheria-otica/
+
 ## Como abrir
 
 Abra `index.html` no navegador. Não há instalação nem etapa de build.
@@ -25,7 +27,7 @@ Tudo que muda fica no objeto `LOJA`, no início do `script.js`: contato, horári
 - `whatsapp` está vazio de propósito: os botões abrem o WhatsApp com a mensagem pronta e pedem para escolher o contato. Em um site real, coloque o número com país e DDD.
 - O endereço não existe, então `linkMapa` abre só o estado no Google Maps.
 
-Antes de publicar, falta incluir `og:url` e `og:image`, que dependem do domínio.
+Se publicar em outro domínio, troque o endereço em `og:url` e `og:image`, no `index.html`.
 
 ## Imagens
 
